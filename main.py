@@ -2,7 +2,7 @@ import random
 random_signs = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%&*"
 def generate_password(length):
     password = ""
-    for sign in range(passordlengde):
+    for sign in range(length):
         password = password + random.choice(random_signs)
     return password
 while True:
